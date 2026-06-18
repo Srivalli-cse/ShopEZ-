@@ -1,0 +1,113 @@
+/* ======================================== */
+/* HEADER MAIN */
+/* ======================================== */
+
+header {
+
+    width: 100%;
+
+    background: rgba(0, 0, 0, 0.85);
+
+    padding: 15px 40px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+
+/* ======================================== */
+/* NAV LINKS BUTTON STYLE */
+/* ======================================== */
+
+header a {
+
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    padding: 10px 20px;
+
+    margin: 0 10px;
+
+    border-radius: 8px;
+
+    transition: all 0.3s ease;
+
+}
+
+
+/* ======================================== */
+/* HOVER LIGHT EFFECT */
+/* ======================================== */
+
+header a:hover {
+
+    background: linear-gradient(45deg, #ff758c, #764ba2);
+
+    box-shadow: 0 0 15px #ff758c;
+
+}
+
+
+/* ======================================== */
+/* CLICK EFFECT */
+/* ======================================== */
+
+header a:active {
+
+    background: linear-gradient(45deg, #ffcc00, #ff758c);
+
+    box-shadow: 0 0 25px #ffcc00;
+
+}
+
+
+/* ======================================== */
+/* ACTIVE PAGE EFFECT */
+/* ======================================== */
+
+header a.active {
+
+    background: linear-gradient(45deg, #ff758c, #764ba2);
+
+    box-shadow: 0 0 20px #ff758c;
+
+}
+
+
+/* ======================================== */
+/* LOGO */
+/* ======================================== */
+
+.logo,
+header h1,
+header h2 {
+
+    color: #ffcc00;
+
+    font-size: 32px;
+
+    font-weight: bold;
+
+}
+
+
+/* ======================================== */
+/* NAV CONTAINER */
+/* ======================================== */
+
+nav {
+
+    display: flex;
+
+    align-items: center;
+
+}

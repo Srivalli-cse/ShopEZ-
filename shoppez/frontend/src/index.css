@@ -1,0 +1,188 @@
+/* ======================================== */
+/* GLOBAL RESET */
+/* ======================================== */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: "Poppins", sans-serif;
+
+}
+
+
+/* ======================================== */
+/* FULL HEIGHT STRUCTURE */
+/* THIS FIXES FOOTER POSITION */
+/* ======================================== */
+
+html,
+body,
+#root {
+
+  height: 100%;
+
+}
+
+
+/* Make React App Flex Column */
+
+#root {
+
+  display: flex;
+
+  flex-direction: column;
+
+}
+
+
+/* Main content grow */
+
+main {
+
+  flex: 1;
+
+}
+
+
+/* ======================================== */
+/* BODY BACKGROUND */
+/* ======================================== */
+
+body {
+
+  min-height: 100vh;
+
+  background: linear-gradient(-45deg, #667eea, #764ba2, #ff758c, #ff7eb3);
+
+  background-size: 400% 400%;
+
+  animation: gradientBG 12s ease infinite;
+
+}
+
+
+@keyframes gradientBG {
+
+  0% {
+
+    background-position: 0% 50%;
+
+  }
+
+  50% {
+
+    background-position: 100% 50%;
+
+  }
+
+  100% {
+
+    background-position: 0% 50%;
+
+  }
+
+}
+
+
+/* ======================================== */
+/* FOOTER FIX */
+/* ======================================== */
+
+footer {
+
+  margin-top: auto;
+
+}
+
+
+
+/* ======================================== */
+/* PAGE ANIMATION */
+/* ======================================== */
+
+.page-transition {
+
+  animation: fadeIn 0.8s ease-in-out;
+
+}
+
+
+@keyframes fadeIn {
+
+  from {
+
+    opacity: 0;
+
+    transform: translateY(15px);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+  }
+
+}
+
+/* ======================================== */
+/* PERFECT FOOTER FIX */
+/* ======================================== */
+
+#root {
+
+  display: flex;
+
+  flex-direction: column;
+
+  min-height: 100vh;
+
+}
+
+
+/* This targets ALL pages like Cart, Orders, Account */
+
+#root>*:not(footer) {
+
+  flex: 1;
+
+}
+
+/* ======================================== */
+/* GLOBAL FOOTER FIX */
+/* ======================================== */
+
+html,
+body,
+#root {
+
+  height: 100%;
+
+}
+
+
+#root {
+
+  display: flex;
+
+  flex-direction: column;
+
+  min-height: 100vh;
+
+}
+
+
+/* Makes all pages take full height */
+
+#root>*:not(footer) {
+
+  flex: 1;
+
+}

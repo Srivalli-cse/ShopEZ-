@@ -1,0 +1,132 @@
+/* ======================================== */
+/* FORCE PREMIUM NAVBAR */
+/* ======================================== */
+
+.navbar {
+
+    width: 100% !important;
+
+    background: rgba(0, 0, 0, 0.75) !important;
+
+    backdrop-filter: blur(15px);
+
+    padding: 20px 60px !important;
+
+}
+
+
+/* container */
+
+.navbar-container {
+
+    display: flex !important;
+
+    justify-content: space-between !important;
+
+    align-items: center !important;
+
+    width: 100% !important;
+
+}
+
+
+/* logo */
+
+.logo {
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    gap: 12px;
+
+}
+
+
+.logo-icon {
+
+    font-size: 36px !important;
+
+}
+
+
+.logo h2 {
+
+    font-size: 36px !important;
+
+    font-weight: 900 !important;
+
+    color: #ffcc00 !important;
+
+    letter-spacing: 4px;
+
+}
+
+
+/* nav links */
+
+.nav-links {
+
+    display: flex !important;
+
+    align-items: center;
+
+}
+
+
+.nav-links a {
+
+    font-size: 20px !important;
+
+    font-weight: 700 !important;
+
+    color: white !important;
+
+    margin-left: 35px !important;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+
+}
+
+
+.nav-links a:hover {
+
+    color: #ffcc00 !important;
+
+    transform: scale(1.1);
+
+}
+
+
+/* shop button */
+
+.shop-btn {
+
+    padding: 12px 30px !important;
+
+    font-size: 18px !important;
+
+    font-weight: bold;
+
+    border-radius: 30px;
+
+    background: linear-gradient(45deg, #ff758c, #764ba2);
+
+    color: white !important;
+
+    text-decoration: none;
+
+    box-shadow: 0 0 15px #ff758c;
+
+}
+
+
+.shop-btn:hover {
+
+    transform: scale(1.1);
+
+    box-shadow: 0 0 30px #ff758c;
+
+}

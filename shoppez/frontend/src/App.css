@@ -1,0 +1,159 @@
+/* ======================================== */
+/* ROOT FULL WIDTH FIX */
+/* ======================================== */
+
+#root {
+
+  width: 100%;
+
+  max-width: 100%;
+
+  margin: 0;
+
+  padding: 0;
+
+}
+
+
+
+/* ======================================== */
+/* NAVBAR FULL WIDTH */
+/* ======================================== */
+
+header,
+.navbar {
+
+  width: 100%;
+
+  padding: 20px 40px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+
+
+/* ======================================== */
+/* LOGO STYLE */
+/* ======================================== */
+
+.logo,
+header h1,
+.navbar h1 {
+
+  font-size: 36px;
+
+  font-weight: 900;
+
+  color: #ffcc00;
+
+  letter-spacing: 3px;
+
+}
+
+
+
+/* ======================================== */
+/* NAVIGATION LINKS */
+/* ======================================== */
+
+nav a,
+.navbar a {
+
+  font-size: 20px;
+
+  font-weight: 600;
+
+  margin: 0 15px;
+
+  color: white;
+
+  text-decoration: none;
+
+}
+
+
+nav a:hover,
+.navbar a:hover {
+
+  color: #ffcc00;
+
+}
+
+
+
+/* ======================================== */
+/* SEARCH BOX */
+/* ======================================== */
+
+input {
+
+  font-size: 16px;
+
+  padding: 10px;
+
+  border-radius: 8px;
+
+  border: none;
+
+}
+
+
+
+/* ======================================== */
+/* BUTTON STYLE */
+/* ======================================== */
+
+button {
+
+  font-size: 16px;
+
+  font-weight: bold;
+
+  padding: 10px 20px;
+
+  border-radius: 8px;
+
+  border: none;
+
+  background: linear-gradient(45deg, #ff758c, #764ba2);
+
+  color: white;
+
+  cursor: pointer;
+
+}
+
+
+button:hover {
+
+  transform: scale(1.05);
+
+}
+
+
+
+/* ======================================== */
+/* CARD STYLE */
+/* ======================================== */
+
+.card {
+
+  border-radius: 15px;
+
+  padding: 20px;
+
+}
+
+
+.card:hover {
+
+  transform: translateY(-10px);
+
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+
+}

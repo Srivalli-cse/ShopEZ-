@@ -1,0 +1,60 @@
+.account-wrapper {
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #dbeafe, #93c5fd, #60a5fa);
+}
+
+.account-card {
+    width: 450px;
+    padding: 40px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #d6f4ff, #87cefa);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.account-card:hover {
+    transform: translateY(-6px);
+}
+
+.account-card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 26px;
+    color: #005f99;
+}
+
+.account-card p {
+    margin: 12px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.account-card button {
+    margin-top: 30px;
+    width: 100%;
+    padding: 14px;
+    border-radius: 30px;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(135deg, #ff4e50, #f00000);
+    color: white;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(240, 0, 0, 0.3);
+}
+
+.account-card button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(240, 0, 0, 0.5);
+    background: linear-gradient(135deg, #ff0000, #b30000);
+}
+
+.account-card button:active {
+    transform: scale(0.97);
+}
