@@ -27,7 +27,7 @@ function Register() {
 
         try {
             await axios.post(
-                "http://localhost:5000/api/auth/register",
+                "https://shopez-1-kjae.onrender.com/api/auth/register",
                 formData
             );
 

@@ -9,7 +9,7 @@ function AdminOrders() {
         const token = localStorage.getItem("token");
 
         axios
-            .get("http://localhost:5000/api/admin/orders", {
+            .get("https://shopez-1-kjae.onrender.com/api/admin/orders", {
                 headers: { Authorization: `Bearer ${token}` },
             })
             .then((res) => setOrders(res.data))

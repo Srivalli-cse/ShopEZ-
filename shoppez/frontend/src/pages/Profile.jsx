@@ -19,7 +19,7 @@ function Profile() {
     const fetchOrders = async () => {
         try {
             const res = await axios.get(
-                "http://localhost:5000/api/orders/my-orders",
+                "https://shopez-1-kjae.onrender.com/api/orders/my-orders",
                 {
                     headers: {
                         Authorization: `Bearer ${user.token}`

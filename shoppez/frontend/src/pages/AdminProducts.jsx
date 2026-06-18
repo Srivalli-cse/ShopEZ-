@@ -19,7 +19,7 @@ function AdminProducts() {
                 }
 
                 const res = await axios.get(
-                    "http://localhost:5000/api/admin/products",
+                    "https://shopez-1-kjae.onrender.com/api/admin/products",
                     {
                         headers: {
                             Authorization: `Bearer ${token}`

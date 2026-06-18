@@ -14,7 +14,7 @@ function ProductDetails() {
 
     useEffect(() => {
         axios
-            .get(`http://localhost:5000/api/products/${id}`)
+            .get(`https://shopez-1-kjae.onrender.com/api/products/${id}`)
             .then((res) => {
                 const productData = {
                     ...res.data,

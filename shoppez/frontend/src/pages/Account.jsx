@@ -19,7 +19,7 @@ function Account() {
 
         setUser(storedUser);
 
-        axios.get("http://localhost:5000/api/orders/my-orders", {
+        axios.get("https://shopez-1-kjae.onrender.com/api/orders/my-orders", {
             headers: {
                 Authorization: `Bearer ${token}`
             }

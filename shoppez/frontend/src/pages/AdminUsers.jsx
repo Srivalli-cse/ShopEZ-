@@ -8,7 +8,7 @@ function AdminUsers() {
     useEffect(() => {
         const token = localStorage.getItem("token");
 
-        axios.get("http://localhost:5000/api/admin/users", {
+        axios.get("https://shopez-1-kjae.onrender.com/api/admin/users", {
             headers: {
                 Authorization: `Bearer ${token}`,
             },

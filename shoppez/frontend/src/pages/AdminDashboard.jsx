@@ -20,7 +20,7 @@ function AdminDashboard() {
             return;
         }
 
-        axios.get("http://localhost:5000/api/admin/stats", {
+        axios.get("https://shopez-1-kjae.onrender.com/api/admin/stats", {
             headers: {
                 Authorization: `Bearer ${token}`
             }

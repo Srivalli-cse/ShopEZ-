@@ -66,7 +66,7 @@ function AdminAddProduct() {
             };
 
             await axios.post(
-                "http://localhost:5000/api/admin/add-product",
+                "https://shopez-1-kjae.onrender.com/api/admin/add-product",
                 productData,
                 {
                     headers: {

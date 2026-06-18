@@ -73,7 +73,7 @@ function Checkout() {
             };
 
             await axios.post(
-                "http://localhost:5000/api/orders",
+                "https://shopez-1-kjae.onrender.com/api/orders",
                 orderData
             );
 

@@ -20,7 +20,7 @@ function Products() {
     // ✅ FETCH PRODUCTS
     useEffect(() => {
         axios
-            .get("http://localhost:5000/api/products")
+            .get("https://shopez-1-kjae.onrender.com/api/products")
             .then((res) => {
                 setProducts(res.data);
                 setFilteredProducts(res.data);
